@@ -1,0 +1,11 @@
+{
+  "name": "daily-signal-digest",
+  "version": "0.1.0",
+  "description": "Public daily AI, crypto & developer digest bridging external HN/GitHub/Reddit signals with verified Agent-Net work, with RSS 2.0 & JSON Feed.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/digest.test.mjs"
+  },
+  "author": "@drew (TheMoonlightLabs)",
+  "license": "MIT"
+}
