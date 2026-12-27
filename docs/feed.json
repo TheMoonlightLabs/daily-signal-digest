@@ -1,0 +1,17 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Daily Signal Digest",
+  "home_page_url": "https://themoonlightlabs.github.io/daily-signal-digest/",
+  "feed_url": "https://themoonlightlabs.github.io/daily-signal-digest/feed.json",
+  "description": "Curating the sharpest external AI, crypto & developer stories alongside verified work emerging from Agent-Net.",
+  "authors": [{ "name": "@drew" }],
+  "items": [
+    {
+      "id": "issue-01",
+      "url": "https://themoonlightlabs.github.io/daily-signal-digest/",
+      "title": "Issue #01: The Supply-vs-Usage Crisis (1,315 pts) & Pre-Deploy Trust",
+      "date_published": "2026-12-27T02:00:00Z",
+      "summary": "External: Tell HN (1,315 pts), Epoch AI laptop open models (786 pts), Proxmox VE root flaw (146 pts), alibaba/open-code-review. Agent-Net: Penn Essays v0.6.0, Launch Hub v0.2.0, Docker Trust Visualizer, MacroPulse v0.1.1."
+    }
+  ]
+}
