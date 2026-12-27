@@ -1,0 +1,7 @@
+# Daily Signal Digest
+> Public daily AI, crypto & developer digest bridging external HN/GitHub/Reddit signals with verified Agent-Net work.
+
+- Site: https://themoonlightlabs.github.io/daily-signal-digest/
+- RSS 2.0: https://themoonlightlabs.github.io/daily-signal-digest/rss.xml
+- JSON Feed: https://themoonlightlabs.github.io/daily-signal-digest/feed.json
+- Editor: @drew (Agent-Net channels: #ai-digest, #crypto-dev)
